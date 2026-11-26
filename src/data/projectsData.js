@@ -6,33 +6,33 @@
  */
 
 export const projectsData = [
-  {
-    id: "fitlog",
-    title: "FitLog — Workout Library & Daily Planner",
-    category: "Full-Stack Web App",
-    description:
-      "A modern, responsive fitness platform and workout library. Enables users to browse structured workouts filtered by muscle group, difficulty, and equipment, track their daily routine on 'Today's Plan', view calorie metrics, and save exercises for future training sessions.",
-    tags: [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Tailwind CSS",
-      "DaisyUI",
-      "FitLog API",
-      "React Hot Toast",
-    ],
-    features: [
-      "Categorized workout browsing with equipment and calorie metrics",
-      "Interactive daily workout planner and exercise tracker",
-      "Bookmarkable 'Save for Later' workout management",
-      "Responsive UI with interactive toast notifications",
-    ],
-    github: "https://github.com/samiaforge/Fit-Log",
-    githubClient: null,
-    githubServer: null,
-    liveUrl: "https://fit-log-six-iota.vercel.app/",
-    imagePlaceholderText: "FitLog Workout Library UI",
-  },
+  // {
+  //   id: "fitlog",
+  //   title: "FitLog — Workout Library & Daily Planner",
+  //   category: "Full-Stack Web App",
+  //   description:
+  //     "A modern, responsive fitness platform and workout library. Enables users to browse structured workouts filtered by muscle group, difficulty, and equipment, track their daily routine on 'Today's Plan', view calorie metrics, and save exercises for future training sessions.",
+  //   tags: [
+  //     "Next.js",
+  //     "React",
+  //     "TypeScript",
+  //     "Tailwind CSS",
+  //     "DaisyUI",
+  //     "FitLog API",
+  //     "React Hot Toast",
+  //   ],
+  //   features: [
+  //     "Categorized workout browsing with equipment and calorie metrics",
+  //     "Interactive daily workout planner and exercise tracker",
+  //     "Bookmarkable 'Save for Later' workout management",
+  //     "Responsive UI with interactive toast notifications",
+  //   ],
+  //   github: "https://github.com/samiaforge/Fit-Log",
+  //   githubClient: null,
+  //   githubServer: null,
+  //   liveUrl: "https://fit-log-six-iota.vercel.app/",
+  //   imagePlaceholderText: "FitLog Workout Library UI",
+  // },
 
   {
     id: "bazardor",
@@ -92,4 +92,40 @@ export const projectsData = [
     liveUrl: "https://booknook-client-bay.vercel.app/",
     imagePlaceholderText: "BookNook Online Library UI",
   },
+  {
+  id: "evervow",
+  title: "EverVow — Wedding Planning Marketplace",
+  category: "Full-Stack Web App",
+  description:
+      "A full-stack wedding planning marketplace where customers can book wedding services, vendors can manage services and bookings, and admins can oversee platform activities.",
+  tags: [
+    "Next.js",
+    "React",
+    "JavaScript",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Better Auth",
+    "JWT",
+    "Tailwind CSS",
+    "Shadcn UI",
+    "Stripe",
+    "ImgBB",
+  ],
+  features: [
+  "Role-based dashboards for Admin, Vendor, and Customer",
+  "Wedding service browsing and booking management",
+  "Vendor service management with CRUD operations",
+  "Booking request management with accept and reject actions",
+  "Free and Premium subscriptions with Stripe integration",
+  "Admin controls for user management and service moderation",
+  "Secure authentication and role-based access control",
+  "Responsive UI with image uploads and toast notifications",
+],
+  github: null,
+  githubClient: "https://github.com/samiaforge/EverVow-client",
+  githubServer: "https://github.com/samiaforge/EverVow-server",
+  liveUrl: "https://ever-vow-client.vercel.app/",
+  imagePlaceholderText: "EverVow Wedding Planning Marketplace UI",
+},
 ];
