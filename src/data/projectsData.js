@@ -6,33 +6,33 @@
  */
 
 export const projectsData = [
-  // {
-  //   id: "fitlog",
-  //   title: "FitLog — Workout Library & Daily Planner",
-  //   category: "Full-Stack Web App",
-  //   description:
-  //     "A modern, responsive fitness platform and workout library. Enables users to browse structured workouts filtered by muscle group, difficulty, and equipment, track their daily routine on 'Today's Plan', view calorie metrics, and save exercises for future training sessions.",
-  //   tags: [
-  //     "Next.js",
-  //     "React",
-  //     "TypeScript",
-  //     "Tailwind CSS",
-  //     "DaisyUI",
-  //     "FitLog API",
-  //     "React Hot Toast",
-  //   ],
-  //   features: [
-  //     "Categorized workout browsing with equipment and calorie metrics",
-  //     "Interactive daily workout planner and exercise tracker",
-  //     "Bookmarkable 'Save for Later' workout management",
-  //     "Responsive UI with interactive toast notifications",
-  //   ],
-  //   github: "https://github.com/samiaforge/Fit-Log",
-  //   githubClient: null,
-  //   githubServer: null,
-  //   liveUrl: "https://fit-log-six-iota.vercel.app/",
-  //   imagePlaceholderText: "FitLog Workout Library UI",
-  // },
+  {
+    id: "fitlog",
+    title: "FitLog — Workout Library & Daily Planner",
+    category: "Full-Stack Web App",
+    description:
+      "A modern, responsive fitness platform and workout library. Enables users to browse structured workouts filtered by muscle group, difficulty, and equipment, track their daily routine on 'Today's Plan', view calorie metrics, and save exercises for future training sessions.",
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "DaisyUI",
+      "FitLog API",
+      "React Hot Toast",
+    ],
+    features: [
+      "Categorized workout browsing with equipment and calorie metrics",
+      "Interactive daily workout planner and exercise tracker",
+      "Bookmarkable 'Save for Later' workout management",
+      "Responsive UI with interactive toast notifications",
+    ],
+    github: "https://github.com/samiaforge/Fit-Log",
+    githubClient: null,
+    githubServer: null,
+    liveUrl: "https://fit-log-six-iota.vercel.app/",
+    imagePlaceholderText: "FitLog Workout Library UI",
+  },
 
   {
     id: "bazardor",
@@ -92,6 +92,43 @@ export const projectsData = [
     liveUrl: "https://booknook-client-bay.vercel.app/",
     imagePlaceholderText: "BookNook Online Library UI",
   },
+
+
+{
+  id: "hireloop",
+  title: "HireLoop — Job Portal & Recruitment Platform",
+  category: "Full-Stack Web App",
+  description:
+    "A full-stack job portal connecting job seekers with recruiters. Job seekers can explore job opportunities and manage their applications, while recruiters can create job listings and manage candidates through role-based dashboards.",
+  tags: [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Shadcn UI",
+    "Better Auth",
+    "MongoDB",
+    "Google OAuth",
+    "Lucide React",
+    "React Hot Toast",
+  ],
+  features: [
+    "Role-based authentication for Job Seekers and Recruiters",
+    "Job browsing and exploration with search and filtering",
+    "Recruiter dashboard for creating and managing job listings",
+    "Job application submission and management",
+    "Candidate management for recruiters",
+    "Protected routes and role-based dashboard access",
+    "Google authentication and email/password login",
+    "Responsive interface with interactive notifications",
+  ],
+  github: null,
+  githubClient: "https://github.com/samiaforge/Hireloop-client",
+  githubServer: "https://github.com/samiaforge/Hireloop-server",
+  liveUrl: "https://hireloop-client-lemon.vercel.app/",
+  imagePlaceholderText: "HireLoop Job Portal UI",
+},
+
   {
   id: "evervow",
   title: "EverVow — Wedding Planning Marketplace",

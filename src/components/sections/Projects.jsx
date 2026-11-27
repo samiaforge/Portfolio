@@ -157,7 +157,7 @@ export const Projects = () => {
               <div className="p-6 sm:p-7 pt-0 border-t border-slate-800/80 flex flex-col gap-2.5 mt-auto">
 
                 {/* BookNook: Separate Client and Server Repositories */}
-                {project.id === 'booknook' || project.id === 'evervow' ? (
+                {project.id === 'booknook' || project.id === 'evervow' || project.id === 'hireloop'  ? (
 
                   <div className="grid grid-cols-2 gap-2">
 
