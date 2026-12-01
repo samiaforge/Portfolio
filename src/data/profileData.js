@@ -14,7 +14,7 @@ export const profileData = {
     "I craft responsive, clean, and user-centered modern web applications with React, Next.js, and modern JavaScript. Blending an analytical mindset from Accounting & Information Systems with software development, I focus on building intuitive, maintainable, and reliable digital solutions.",
 
   // Dedicated asset paths (easily swappable)
-  resumeUrl:  "/Meheli_Akther_Samia_Developer_Resume.pdf",
+  resumeUrl:  "/Meheli_Akther_Samia_Developer_Resume 2.pdf",
   portraitUrl: "/images/profile..jpeg",
 
   // Core tech stack chips displayed in Hero
